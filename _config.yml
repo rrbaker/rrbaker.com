@@ -1,8 +1,9 @@
 # --- Site identity -----------------------------------------------------------
 title: Rob Baker
-tagline: Aspiring writer and literary editor
+tagline: Writer and literary editor
 description: >-
-  Rob Baker is an aspiring writer and literary editor in Worcester County, Massachusetts.
+  Rob Baker writes poems, flash fiction, and short stories in Worcester County,
+  Massachusetts, and edits The Worcester Review.
 author: Rob Baker
 
 # Full production URL, no trailing slash. Change this if the domain changes.
@@ -15,6 +16,14 @@ links:
     url: "mailto:rrbaker@gmail.com"
   - name: Instagram
     url: "https://www.instagram.com/rrbaker"
+
+# Newsletter link in the footer, shown after the links above.
+# Turn on when the Substack launches (go/no-go decision in May 2027).
+# To turn on: set enabled to true and put the Substack URL in url.
+newsletter:
+  enabled: false
+  name: Newsletter
+  url: ""
 
 # --- Build -------------------------------------------------------------------
 # No theme: every layout and stylesheet in this repo is ours.

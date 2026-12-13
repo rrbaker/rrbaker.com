@@ -1,0 +1,22 @@
+# Publications for the Writing section on the home page.
+#
+# Add one entry for each published piece. The page sorts the list by date,
+# newest first. While this list is empty, the Writing section (and its
+# heading) does not show on the page.
+#
+# Fields:
+#   title:   title of the piece
+#   journal: name of the journal or magazine
+#   date:    publication date, as YYYY-MM-DD (use -01 for an unknown day or month)
+#   url:     link to the piece, or to the issue (optional: leave out if there is none)
+#
+# When you add the first entry, delete the "[]" line at the bottom.
+#
+# Example (remove the "# " at the start of each line to use it):
+#
+# - title: "Poem Title"
+#   journal: "Journal Name"
+#   date: 2027-03-01
+#   url: "https://example.com/poem-title"
+
+[]
