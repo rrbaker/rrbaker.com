@@ -49,7 +49,7 @@ I write poems, flash fiction, and short stories in Worcester County, Massachuset
   </li>
 </ul>
 
-## Tools for writers
+## Resources for writers
 
 <ul role="list">
   <li>

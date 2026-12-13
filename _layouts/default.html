@@ -26,6 +26,8 @@
 
   <!-- Outside <main> so it maps to the contentinfo landmark. -->
   <footer>
+    <h2>Contact</h2>
+    <p class="links">
     {%- for link in site.links %}
       {%- unless forloop.first %}
       <span class="sep" aria-hidden="true">&middot;</span>
@@ -40,6 +42,7 @@
       <span class="sep" aria-hidden="true">&middot;</span>
       <a href="{{ site.newsletter.url }}">{{ site.newsletter.name | default: "Newsletter" }}</a>
     {%- endif %}
+    </p>
   </footer>
 
 </body>

@@ -89,14 +89,18 @@ hr {
 /* Wrapping row rather than a rigid line, so the links reflow at 200% zoom
    and at 320px instead of pushing the page sideways. */
 footer {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.25rem 0.6rem;
   max-width: 34rem;
   margin: 0 auto;
   color: var(--ink-muted);
   font-size: 0.9375rem;
+}
+footer h2 { margin-top: 0; }
+footer .links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.6rem;
+  margin: 0;
 }
 footer a { color: var(--ink-muted); }
 footer .sep { opacity: 0.5; }
